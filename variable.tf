@@ -1,0 +1,8 @@
+variable "resources" {
+  
+}
+
+variable "storeg" {
+
+}
+
